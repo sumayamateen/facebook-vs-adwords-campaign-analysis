@@ -2,7 +2,7 @@
 
 **Excel · Tableau · Statistics** | 365 days of daily campaign data, 2023
 
-![Clicks vs conversions](images/clicks_vs_conversions.png)
+![Clicks vs conversions](Campagin_Conversion_Comparsion.png)
 
 ## Business problem
 A marketing team runs ads on Facebook and AdWords and needs to decide which platform deserves more of the budget.
