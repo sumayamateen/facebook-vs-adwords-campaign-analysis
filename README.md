@@ -37,9 +37,6 @@ Totals and rates are calculated from the daily values. The analysis uses descrip
 - Revenue per conversion is not given, so return on ad spend cannot be calculated.
 
 ## Tableau
-[Facebook regression view](https://public.tableau.com/app/profile/sumaya.mateen/viz/Book1_17622622567270/RegressionModelFB)
-
-# Visualization Preview
 
 ## Tableau Regression Analysis
 
@@ -50,3 +47,18 @@ Totals and rates are calculated from the daily values. The analysis uses descrip
 https://public.tableau.com/app/profile/sumaya.mateen/viz/Book1_17622622567270/RegressionModelFB
 
 ![Summary statistics](2_Digital_Marketing_Campaign_Report.pdf)
+
+
+## Tableau
+
+### **Tableau Regression Analysis**
+
+<h3 align="center"><b>Facebook Regression Analysis</b></h3>
+
+<img width="1161" height="469" alt="Facebook Regression Analysis" src="https://github.com/user-attachments/assets/b190d3bf-e415-4e8d-be5d-33ed02cfcacc" />
+
+### Tableau Public Visualization
+
+https://public.tableau.com/app/profile/sumaya.mateen/viz/Book1_17622622567270/RegressionModelFB
+
+[Summary statistics](2_Digital_Marketing_Campaign_Report.pdf)
